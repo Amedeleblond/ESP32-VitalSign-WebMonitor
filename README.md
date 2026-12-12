@@ -33,9 +33,12 @@ All sensors operate on a regulated **3.3 V DC** rail supplied by the ESP32 devel
 
 ## Hardware Prototype & Live Web Dashboard
 
-| Annotated Breadboard Prototype | Live Web Dashboard (ESP32 Local Server) |
-| :---: | :---: |
-| ![Prototype](images/ESP32-VitalSign-WebMonitor.jpg) | ![Dashboard](images/dashboard_preview.jpg) |
+| Annotated Breadboard Prototype |
+| :---: |
+| ![Prototype](images/ESP32-VitalSign-WebMonitor.jpg) |
+| :---: |
+|Live Web Dashboard (ESP32 Local Server) | 
+![Dashboard](images/dashboard_preview.jpg) |
 
 ---
 
