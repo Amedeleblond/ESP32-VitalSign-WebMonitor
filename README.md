@@ -27,7 +27,7 @@ All sensors operate on a regulated **3.3 V DC** rail supplied by the ESP32 devel
 | **Pulse Oximeter & HR** | MAX30100 / MAX30102 | `SDA`: GPIO 21<br>`SCL`: GPIO 22<br>`INT`: GPIO 19 | I2C Bus (`0x57`), IR LED set to `7.6 mA` | ![MAX30100](images/max30100_sensor.jpg) |
 | **Body Temp. Probe** | DS18B20 (Waterproof) | `DATA`: GPIO 5 | Dallas 1-Wire Bus + **4.7 kΩ pull-up** to `3V3` | ![DS18B20](images/Sensor_DS18B20_probe.jpg) |
 | **Room Temp. & Humidity** | DHT11 Digital Module | `DATA`: GPIO 18 | Single-wire digital bus | ![DHT11](images/dht11_sensor.jpg) |
-| **Pull-up Resistor** | 4.7 kΩ (1/4 W) | Between GPIO 5 & `3V3` | Required for 1-Wire open-drain bus stability | — |
+| **Pull-up Resistor** | 4.7 kΩ (1/4 W) | Between GPIO 5 & `3V3` | Required for 1-Wire open-drain bus stability | ![4.7k Resistor](images/resistor_4k7.jpg) |
 
 ---
 
@@ -35,7 +35,7 @@ All sensors operate on a regulated **3.3 V DC** rail supplied by the ESP32 devel
 
 | Annotated Breadboard Prototype | Live Web Dashboard (ESP32 Local Server) |
 | :---: | :---: |
-| ![Prototype](images/hardware_prototype.jpg) | ![Dashboard](images/dashboard_preview.jpg) |
+| ![Prototype](images/ESP32-VitalSign-WebMonitor.jpg) | ![Dashboard](images/dashboard_preview.jpg) |
 
 ---
 
